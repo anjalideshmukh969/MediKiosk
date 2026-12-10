@@ -2,6 +2,7 @@ import "dotenv/config"; // must be first: loads .env
 import { connectDB } from "./config/db.js";
 import app from "./app.js";
 
+
 // stop early with a clear message if .env is incomplete
 const missing = ["MONGO_URI", "JWT_SECRET", "CLIENT_URL"].filter((k) => !process.env[k]);
 if (missing.length) {

@@ -1,5 +1,4 @@
 import Joi from "joi";
-
 // ABHA number: 14 digits, hyphens allowed (91-1234-5678-9012)
 export const sendOtpSchema = Joi.object({
   abhaNumber: Joi.string().trim().pattern(/^\d{2}-?\d{4}-?\d{4}-?\d{4}$/).required()

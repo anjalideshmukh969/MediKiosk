@@ -1,6 +1,6 @@
 import Joi from "joi";
 
-const email = Joi.string().trim().lowercase().email().required();
+const email = Joi.string().trim().lowercase().email({ tlds: { allow: false } }).required();
 
 export const registerSchema = Joi.object({
   // letters of any language (Hindi, Marathi...), spaces, dots, - and '

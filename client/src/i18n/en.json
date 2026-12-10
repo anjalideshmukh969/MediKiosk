@@ -1,0 +1,90 @@
+{
+  "nav": { "how": "How it works", "features": "Features", "login": "Login", "register": "Register", "logout": "Logout", "interview": "Interview", "status": "My visits", "dashboard": "Patients" },
+  "common": {
+    "loading": "Loading...", "next": "Next", "back": "Back", "save": "Save", "continue": "Continue", "skip": "Skip",
+    "submit": "Submit", "retry": "Try again", "yes": "Yes", "no": "No", "optional": "optional",
+    "disclaimer": "Student prototype. It does not diagnose or prescribe. Every summary is a draft for a doctor to review. Sample data only."
+  },
+  "home": {
+    "badge": "OPD case-taking, before you meet the doctor",
+    "title1": "Tell your story once.", "title2": "Meet your doctor ready.",
+    "sub": "Answer history questions by voice or touch, upload old reports, and let the doctor start with a clear summary instead of a blank page.",
+    "ctaPatient": "Start as patient", "ctaDoctor": "Doctor login",
+    "langNote": "Works in English and Hindi. Link your ABHA ID with an OTP.",
+    "sampleCount": "Question 4 of 12", "sampleVoice": "Voice or touch",
+    "sampleQ": "Do you have chest pain right now?",
+    "sampleA1": "Yes, it is happening now", "sampleA2": "Sometimes, it comes and goes", "sampleA3": "No",
+    "sampleFlagTitle": "Urgent flag raised.", "sampleFlagText": "This patient moves to the top of the doctor's list.",
+    "howTitle": "How it works",
+    "s1t": "Consent and ABHA", "s1d": "The patient agrees to data capture and links an ABHA ID with an OTP.",
+    "s2t": "History interview", "s2d": "Questions in the patient's language, answered by voice or touch.",
+    "s3t": "Upload old reports", "s3d": "OCR reads prescriptions and reports and picks out the medicine names.",
+    "s4t": "Doctor reviews", "s4d": "A draft summary opens with emergencies first. The doctor edits and approves it.",
+    "featTitle": "Built for a busy OPD",
+    "f1t": "Red-flag detection", "f1d": "Rules plus AI mark emergency symptoms for the doctor.",
+    "f2t": "Ayurveda history", "f2d": "The longer AYUSH intake is captured before the visit, not during it.",
+    "f3t": "Editable summary", "f3d": "AI writes a draft. The doctor changes anything and approves the final version.",
+    "f4t": "ABDM ready", "f4d": "Mock ABHA login and FHIR-style JSON export, built to swap in the ABDM sandbox.",
+    "f5t": "Consent first", "f5d": "Nothing is captured until the patient says yes, and they can withdraw later.",
+    "f6t": "Two languages", "f6d": "English and Hindi screens, with voice answers in the same language.",
+    "sih": "Smart India Hackathon 2026 · SIH26047 · Ministry of Ayush"
+  },
+  "auth": {
+    "loginTitle": "Welcome back", "registerTitle": "Create your account",
+    "name": "Full name", "email": "Email", "phone": "Mobile number", "password": "Password",
+    "passwordHint": "At least 8 characters, with a letter and a digit",
+    "loginBtn": "Login", "registerBtn": "Create account",
+    "noAccount": "New here?", "haveAccount": "Already have an account?",
+    "demo": "Demo accounts: patient@demo.test / DemoPatient123 · doctor@demo.test / DemoDoctor123"
+  },
+  "consent": {
+    "title": "Your consent", "intro": "Before we start, please read how your information is used.",
+    "p1": "We ask about your health history and keep your answers.",
+    "p2": "Reports you upload are read by software to find medicine names.",
+    "p3": "Your doctor sees a draft summary. The doctor decides everything about your care.",
+    "p4": "You can withdraw your consent at any time.",
+    "check": "I have read this and I agree", "agree": "I agree and continue",
+    "given": "You have given consent.", "withdraw": "Withdraw consent",
+    "withdrawn": "Consent withdrawn. You cannot continue until you agree again."
+  },
+  "abha": {
+    "title": "Link your ABHA ID", "intro": "Optional. Link your ABHA to connect your records.",
+    "number": "ABHA number (14 digits)", "sendOtp": "Send OTP", "otp": "Enter the 6-digit OTP",
+    "verify": "Verify and link", "demo": "Demo mode: the OTP is 123456",
+    "linked": "ABHA linked", "address": "ABHA address", "skip": "Skip for now", "continue": "Continue to interview"
+  },
+  "interview": {
+    "startTitle": "Before we begin", "age": "Your age", "gender": "Gender",
+    "male": "Male", "female": "Female", "other": "Other", "begin": "Start interview",
+    "progress": "Question {{n}} of {{total}}", "speak": "Speak your answer", "listening": "Listening... tap to stop",
+    "noVoice": "Voice input is not supported in this browser. Please type.",
+    "typeHere": "Type your answer here",
+    "emergencyNote": "If this is an emergency, tell the staff at the desk right now or call 112.",
+    "required": "Please answer this question to continue", "toUpload": "Continue to reports"
+  },
+  "upload": {
+    "title": "Upload old reports", "intro": "Optional. Photos or PDFs of prescriptions and reports (max 10 MB each).",
+    "drop": "Tap to choose a file, or drop it here", "uploading": "Uploading and reading...",
+    "ocrDone": "Read successfully", "ocrFailed": "Could not read this file", "medicines": "Medicines found",
+    "none": "No medicines found", "submit": "Submit to my doctor", "submitting": "Submitting...",
+    "skipNote": "You can submit without any reports.", "badType": "Only JPG, PNG or PDF files up to 10 MB"
+  },
+  "status": {
+    "title": "My visits", "empty": "No visits yet.", "draft": "Not submitted", "waiting": "Waiting for doctor",
+    "approved": "Doctor reviewed", "urgentTitle": "Please tell the staff now",
+    "urgentText": "Some of your answers need quick attention. Please tell the staff at the desk.",
+    "okTitle": "Sent to your doctor", "okText": "Your doctor will see your answers before the visit.",
+    "view": "View summary", "hide": "Hide summary", "newVisit": "Start a new interview"
+  },
+  "doctor": {
+    "title": "Patients", "all": "All", "urgent": "Urgent", "normal": "Normal", "refresh": "Refresh",
+    "name": "Patient", "ageGender": "Age / gender", "urgency": "Urgency", "submitted": "Submitted", "summary": "Summary",
+    "open": "Open", "prev": "Previous", "next": "Next", "empty": "No submitted interviews yet.",
+    "back": "Back to patients", "redFlags": "Red flags", "noFlags": "No red flags found.", "answers": "Patient answers",
+    "reports": "Reports", "noReports": "No reports uploaded.", "viewFile": "View file", "medicines": "Medicines",
+    "summaryTitle": "Summary (draft for your review)", "aiDown": "The AI draft is not available. Please write the summary from the answers.",
+    "approvedNote": "Approved. This summary is final.", "save": "Save changes", "approve": "Save and approve",
+    "export": "Export FHIR JSON", "saved": "Saved", "approvedDone": "Approved", "addMedicine": "Add medicine",
+    "remove": "Remove", "onePerLine": "One item per line"
+  }
+}

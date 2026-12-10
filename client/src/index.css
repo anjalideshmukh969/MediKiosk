@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+/* ---- MediKiosk theme (same colors as the home page design) ---- */
+@theme {
+  --color-ground: #F6FAF8;
+  --color-ink: #0F2A24;
+  --color-brand: #0F766E;
+  --color-brand-dark: #0B5A54;
+  --color-muted: #35504A;
+  --color-line: #D5E3DE;
+  --color-soft: #E6F4F1;
+  --color-saffron: #FDF1DC;
+  --color-saffron-ink: #7A4A00;
+  --color-alert: #FDECEA;
+  --color-alert-ink: #8A1C12;
+  --font-display: "Space Grotesk", "Noto Sans Devanagari", sans-serif;
+  --font-sans: Inter, "Noto Sans Devanagari", sans-serif;
+}
+
+body { @apply bg-ground font-sans text-ink; margin: 0; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+
+/* ---- small reusable pieces ---- */
+.btn { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-xl px-5 text-base font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+.btn-primary { @apply bg-brand text-white hover:bg-brand-dark; }
+.btn-dark { @apply bg-ink text-white hover:opacity-90; }
+.btn-ghost { @apply border border-ink bg-transparent text-ink hover:bg-soft; }
+.card { @apply rounded-2xl border border-line bg-white p-6; }
+.input { @apply min-h-11 w-full rounded-xl border border-line bg-white px-4 text-base; }
+.label { @apply mb-1 block text-sm font-semibold text-muted; }
+.chip { @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold; }
+.alert-box { @apply rounded-xl bg-alert p-4 text-alert-ink; }
